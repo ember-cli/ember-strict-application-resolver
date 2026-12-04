@@ -1,18 +1,14 @@
 {
   "solution": {
     "ember-strict-application-resolver": {
-      "impact": "patch",
-      "oldVersion": "0.1.0",
-      "newVersion": "0.1.1",
+      "impact": "minor",
+      "oldVersion": "0.1.1",
+      "newVersion": "0.2.0",
       "tagName": "latest",
       "constraints": [
         {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        },
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :memo: Documentation"
+          "impact": "minor",
+          "reason": "Appears in changelog section :rocket: Enhancement"
         },
         {
           "impact": "patch",
@@ -22,5 +18,5 @@
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2025-12-09) \n\n* ember-strict-application-resolver 0.1.1 (patch)\n\n#### :bug: Bug Fix\n* `ember-strict-application-resolver`\n  * [#17](https://github.com/ember-cli/ember-strict-application-resolver/pull/17) Widen module type ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### :memo: Documentation\n* `ember-strict-application-resolver`\n  * [#16](https://github.com/ember-cli/ember-strict-application-resolver/pull/16) Update glob patterns in README for services and routes ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### :house: Internal\n* `ember-strict-application-resolver`\n  * [#14](https://github.com/ember-cli/ember-strict-application-resolver/pull/14) Add test for non-standard registrations ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n  * [#12](https://github.com/ember-cli/ember-strict-application-resolver/pull/12) Add build to CI ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n  * [#9](https://github.com/ember-cli/ember-strict-application-resolver/pull/9) Try: 3.28 ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n  * [#10](https://github.com/ember-cli/ember-strict-application-resolver/pull/10) Upgrade from Glint v2 alpha to stable 'v2' ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### Committers: 1\n- [@NullVoxPopuli](https://github.com/NullVoxPopuli)\n"
+  "description": "## Release (2026-12-04)\n\n* ember-strict-application-resolver 0.2.0 (minor)\n\n#### :rocket: Enhancement\n* `ember-strict-application-resolver`\n  * [#19](https://github.com/ember-cli/ember-strict-application-resolver/pull/19) Enable loading and error substates ([@evoactivity](https://github.com/evoactivity))\n\n#### :house: Internal\n* `ember-strict-application-resolver`\n  * [#20](https://github.com/ember-cli/ember-strict-application-resolver/pull/20) Fix tests on ember-source 7: babel-plugin-ember-template-compilation v4 ([@betocantu93](https://github.com/betocantu93))\n\n#### Committers: 2\n- Alberto Cantú Gómez ([@betocantu93](https://github.com/betocantu93))\n- Liam ([@evoactivity](https://github.com/evoactivity))\n"
 }

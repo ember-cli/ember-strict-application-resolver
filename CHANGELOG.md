@@ -1,5 +1,21 @@
 # Changelog
 
+## Release (2026-12-04)
+
+* ember-strict-application-resolver 0.2.0 (minor)
+
+#### :rocket: Enhancement
+* `ember-strict-application-resolver`
+  * [#19](https://github.com/ember-cli/ember-strict-application-resolver/pull/19) Enable loading and error substates ([@evoactivity](https://github.com/evoactivity))
+
+#### :house: Internal
+* `ember-strict-application-resolver`
+  * [#20](https://github.com/ember-cli/ember-strict-application-resolver/pull/20) Fix tests on ember-source 7: babel-plugin-ember-template-compilation v4 ([@betocantu93](https://github.com/betocantu93))
+
+#### Committers: 2
+- Alberto Cantú Gómez ([@betocantu93](https://github.com/betocantu93))
+- Liam ([@evoactivity](https://github.com/evoactivity))
+
 ## Release (2025-12-09)
 
 * ember-strict-application-resolver 0.1.1 (patch)
