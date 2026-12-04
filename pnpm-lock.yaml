@@ -70,8 +70,8 @@ importers:
         specifier: ^2.19.12
         version: 2.19.12
       babel-plugin-ember-template-compilation:
-        specifier: ^2.2.5
-        version: 2.4.1
+        specifier: ^4.0.2
+        version: 4.0.2
       concurrently:
         specifier: ^9.0.1
         version: 9.2.0
@@ -2087,6 +2087,10 @@ packages:
 
   babel-plugin-ember-template-compilation@3.0.0:
     resolution: {integrity: sha512-tIZh1sgvswtJqtjiAQLZEtfje37HvsFsivV3jOrkruq0K1JzewP5VUJxx72qK3vwqFOG6XtiVXYBNyEJFmdXgQ==}
+    engines: {node: '>= 18.*'}
+
+  babel-plugin-ember-template-compilation@4.0.2:
+    resolution: {integrity: sha512-xrmOg1vMuvJl6R7VK2RE1nDqprBC/U6j68T9hRyX+uzVhDUczk1UliszWXnMjXsWn24xQll1w6KKNLsPV24BqA==}
     engines: {node: '>= 18.*'}
 
   babel-plugin-htmlbars-inline-precompile@5.3.1:
@@ -8687,12 +8691,18 @@ snapshots:
 
   babel-plugin-ember-template-compilation@2.4.1:
     dependencies:
-      '@glimmer/syntax': 0.94.9
+      '@glimmer/syntax': 0.95.0
       babel-import-util: 3.0.1
 
   babel-plugin-ember-template-compilation@3.0.0:
     dependencies:
       '@glimmer/syntax': 0.94.9
+      babel-import-util: 3.0.1
+      import-meta-resolve: 4.1.0
+
+  babel-plugin-ember-template-compilation@4.0.2:
+    dependencies:
+      '@glimmer/syntax': 0.95.0
       babel-import-util: 3.0.1
       import-meta-resolve: 4.1.0
 
@@ -9662,7 +9672,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.28.0
       '@babel/eslint-parser': 7.28.0(@babel/core@7.28.0)(eslint@9.32.0(jiti@2.4.2))
-      '@glimmer/syntax': 0.94.9
+      '@glimmer/syntax': 0.95.0
       content-tag: 2.0.3
       eslint-scope: 7.2.2
       html-tags: 3.3.1
